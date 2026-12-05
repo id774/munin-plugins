@@ -21,8 +21,8 @@
 #  - This script copies 'process_monitoring' to /usr/local/share/munin/plugins
 #    and creates a symlink in /etc/munin/plugins.
 #  - Existing plugin file at destination will be overwritten.
-#  - Grant root to the plugin via 'user root' in /etc/munin/plugin-conf.d/local
-#    if you monitor iptables rules. The plugin does not call sudo, and no
+#  - Configure the plugin to run with root privileges by setting 'user root'
+#    in /etc/munin/plugin-conf.d/local if you monitor iptables rules. The plugin does not call sudo, and no
 #    sudoers entry is required.
 #  - Use --uninstall to remove the plugin and its symlink.
 #
