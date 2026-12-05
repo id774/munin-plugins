@@ -82,7 +82,7 @@ The installers:
 - copy the matching plugin to `/usr/local/share/munin/plugins/`
 - create the matching symlink in `/etc/munin/plugins/`
 - create the required directories when they do not already exist
-- set the plugin executable permission
+- make the plugin executable
 
 Restart munin-node with the service-management mechanism used by the host.
 On a systemd-based host:
