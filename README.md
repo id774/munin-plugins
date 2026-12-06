@@ -37,7 +37,7 @@ configuration, defaults, and execution semantics are maintained in
 - Per-target enable/disable configuration in `process_monitoring`
 - Warning and critical threshold support
 - Capability-based automatic configuration checks
-- Plugin runtime does not invoke `sudo`; privileged collection uses
+- Plugin runtime does not invoke `sudo`. Privileged collection uses
   munin-node's per-plugin execution identity
 
 ## Supported Environments
