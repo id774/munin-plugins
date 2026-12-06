@@ -154,7 +154,7 @@ warning merely because no work was performed and may be silent.
 Emit diagnostics only when the operator needs them. Use warning-level reporting
 for degraded but recoverable conditions and error-level reporting for failures
 that prevent the affected logical operation from completing correctly. Never
-add human-readable diagnostics to Munin protocol stdout; Sections 4.2 and 4.3
+add human-readable diagnostics to Munin protocol stdout. Sections 4.2 and 4.3
 remain authoritative for machine-readable output.
 
 ### 1.5 Pull Request Scope and History
@@ -465,10 +465,10 @@ An installer:
   standard header-extracting `usage()` calls `check_commands awk` immediately
   before invoking `awk`.
 - A `check_system()` function that invokes `uname` calls
-  `check_commands uname` before its first use of `uname`; callers do not carry
+  `check_commands uname` before its first use of `uname`. Callers do not carry
   `uname` solely on behalf of that `check_system()` call.
 - A `check_sudo()` function that invokes `sudo -v` calls
-  `check_commands sudo` immediately before its first use of `sudo`; callers do
+  `check_commands sudo` immediately before its first use of `sudo`. Callers do
   not carry `sudo` solely on behalf of that `check_sudo()` call.
 - Moving usage-only `awk` ownership into `usage()`, `uname` ownership into
   `check_system()`, or `sudo` ownership into `check_sudo()`, including removal
