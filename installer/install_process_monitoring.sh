@@ -224,7 +224,7 @@ final_message() {
     echo "   $PLUGIN_DST"
     echo ""
     echo " Configure supported site-specific settings under /etc/munin/plugin-conf.d/."
-    echo " Do not edit the installed plugin for persistent customization; this"
+    echo " Do not edit the installed plugin for persistent customization. This"
     echo " installer overwrites $PLUGIN_DST on the next installation."
     echo " Changes to process names, thresholds, or labels belong in the maintained"
     echo " source rather than the installed copy."
