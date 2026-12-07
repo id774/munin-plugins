@@ -51,7 +51,7 @@
 #      env.sshd 1
 #      env.xrdp 0
 #
-#    Only the targets you actually want to change need to be listed; any
+#    Only the targets you actually want to change need to be listed. Any
 #    variable left out keeps the default shown above.
 #
 #    If both are defined, the environment variable (plugin-conf.d setting)
@@ -290,7 +290,7 @@ count_comm() {
 # --- Data collection phase ---
 fetch() {
     # Count iptables rules matching specific description
-    # Requires root; see the Note in the header for the 'user root' setting
+    # Requires root. See the Note in the header for the 'user root' setting.
     if [ "$iptables" -eq 1 ]; then
         CMD=$(iptables -vn -L 2>/dev/null | grep -c "SET name: SSH side: source")
         echo "iptables.value $CMD"
